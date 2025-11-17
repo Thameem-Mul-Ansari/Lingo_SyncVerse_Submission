@@ -1,19 +1,19 @@
 import { initializeApp } from "firebase/app";
-import { getFirestore } from "firebase/firestore";  
-import { getAuth } from 'firebase/auth';
-import { getStorage } from 'firebase/storage';
- 
+import { getFirestore } from "firebase/firestore";
+import { getAuth } from "firebase/auth";
+import { getStorage } from "firebase/storage";
+
 const firebaseConfig = {
-  apiKey: "AIzaSyDC9IvtQY4Hx4xQXd1unbKYMaPqSl6XJYQ",
-  authDomain: "syncverse-b0d18.firebaseapp.com",
-  projectId: "syncverse-b0d18",
-  storageBucket: "syncverse-b0d18.firebasestorage.app",
-  messagingSenderId: "466703886707",
-  appId: "1:466703886707:web:fab59664351d3346edbd06",
-  measurementId: "G-0Q4BJGXCQ7"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID,
 };
- 
+
 export const app = initializeApp(firebaseConfig);
-export const db = getFirestore(app);  
+export const db = getFirestore(app);
 export const auth = getAuth(app);
 export const storage = getStorage(app);
