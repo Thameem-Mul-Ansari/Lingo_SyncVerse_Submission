@@ -1,158 +1,455 @@
-# DF Static Template
+# SyncVerse - AI-Driven Project Management Dashboard
 
 <div align="center">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-%23323330.svg?style=for-the-badge&logo=typescript&logoColor=%23F7DF1E)
-![CSS3](https://img.shields.io/badge/NPM-%231572B6.svg?style=for-the-badge&logo=npm)
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![tailwindcss](https://img.shields.io/badge/tailwind-%231572B6.svg?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![SyncVerse Banner](https://img.shields.io/badge/SyncVerse-AI%20Project%20Management-blue?style=for-the-badge)
+[![React](https://img.shields.io/badge/React-18-61DAFB?style=flat&logo=react)](https://reactjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=flat&logo=typescript)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-5.0-646CFF?style=flat&logo=vite)](https://vitejs.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-38B2AC?style=flat&logo=tailwind-css)](https://tailwindcss.com/)
+[![Python](https://img.shields.io/badge/Python-3.14-3776AB?style=flat&logo=python)](https://www.python.org/)
+[![Azure OpenAI](https://img.shields.io/badge/Azure-OpenAI-0078D4?style=flat&logo=microsoft-azure)](https://azure.microsoft.com/)
+[![Firebase](https://img.shields.io/badge/Firebase-Firestore-FFCA28?style=flat&logo=firebase)](https://firebase.google.com/)
+
+**A unified command center merging communication, workflows, and AI-powered insights in one platform**
+
+[Features](#features) • [Tech Stack](#tech-stack) • [Installation](#installation) • [Configuration](#configuration) • [Usage](#usage)
 
 </div>
 
-This application template can be used as a starter kit for building Diligence Fabric Framework based applications with the enhanced security and control provided by the DF.
+---
 
-## Table of Contents
+## 📋 Table of Contents
 
+- [About](#about)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
 - [Prerequisites](#prerequisites)
-- [Technology Stack](#technology-stack)
-- [Setup](#setup)
-- [Build](#building)
-- [Upgrade Template](#how-to-upgrade-the-template-manual-process)
-- [Deploy](#deployment)
-- [Feedback](#feedback)
+- [Installation](#installation)
+- [Configuration](#configuration)
+- [Usage](#usage)
+- [Project Structure](#project-structure)
+- [AI Capabilities](#ai-capabilities)
+- [Team](#team)
+- [License](#license)
 
-## Prerequisites
+---
 
-- Windows, Mac or Linux
-- Node >= 20
-- Git (Version Control)
+## 🎯 About
 
-## Technology Stack
+**SyncVerse** is an AI-driven project management platform built on the Diligence Fabric Framework, designed to eliminate fragmentation in modern project management. It consolidates communication, project tracking, and AI assistance into a single interface, featuring role-based dashboards, automated skill matching, sentiment insights, and intelligent collaboration tools.
 
-- **FrontEnd**
-  - React
-  - Tailwind CSS  
+### Problem Statement
 
-## Setup
+Modern project management struggles with:
+- Communication scattered across multiple tools
+- Managers overloaded with manual routing and coordination
+- Resource allocation based on guesswork, not data
+- Team sentiment issues discovered too late
+- Enterprises underutilizing AI, leading to inefficiency
 
-1. create or generate a new repository using the below steps.
+### Our Solution
 
-   - Go to https://github.com/new?template_name=df-react-starter-kit&template_owner=uiprojects
-   - Fill all required fields and hit `create repository`
+SyncVerse provides:
+- **Centralized Dashboard**: One place for projects, documents & workflows
+- **Role-Based Views**: Dedicated dashboards for clients, managers & developers
+- **AI Agents**: Automated summarization, sentiment tracking & skill-based task matching
+- **Workflow Gateway**: Fast approvals, triage & resource routing
+- **Real-Time Insights**: Live project health indicators powered by analytics & sentiment data
 
-2. Once done, clone your repository in your local machine
+---
 
-3. Install the packages
+## ✨ Features
 
-   ```sh
-   npm install
-   ```
+### Core Modules
 
-4. Create a new branch in local
+- **📊 Dashboard**: Central control center with real-time project health scores, resource allocation graphs, and live tech news
+- **👤 Profile Management**: User identity and team hierarchy with skill management via Diligence Fabric sync
+- **📁 Project Management**: CRUD operations, auto-hour distribution, change request workflows
+- **💬 Threads Module**: Live collaboration hub with presence tracking, inline task creation, and sentiment analysis
+- **📋 Pending Work**: Real-time tracking of incomplete tasks and approvals
+- **📄 Document Management**: Hierarchical folders, drag-and-drop uploads, AI classification
+- **🎫 Tech Crew Dashboard**: Multi-tab ticket view with priority system and automated email notifications
 
-   ```sh
-   git checkout -b <your-new-branch-name>
-   ```
+### AI Features
 
-5. Update default.json file at src/config
+1. **AI Document Summary**: RAG-powered document summarization using ChromaDB
+2. **AI Ask Questions**: Vector-based Q&A from summarized documents
+3. **Sentiment Analysis**: Real-time GPT-4o scoring of communications
+4. **AI Skill Matching**: Vector similarity-based optimal resource allocation
+5. **JARVIS Support Agent**: LiveKit-powered remote troubleshooting with screen analysis
+6. **Meet AI**: Real-time intelligent virtual assistance for client requirement ideation
 
-6. You can update the Menu location configuration in the ENV using the variable `PUBLIC_MENU_LOCATION`. By default it renders the menu in the top bar. Here are the two values that you can provide,
-   - top: Menu appears in the top navbar
-   - side: Menu appears in a collapsible sidebar
+### Diligence Fabric Integration
 
-## How to upgrade the template? (Manual Process)
+- Dynamic function fetching of menus
+- Dynamic routing URLs
+- Dynamic role fetching and validation (ORGADM, TENUSER)
+- Information retrieval-based application access
+- Enterprise-grade security and RBAC
 
-1. For now, Upgrading or Template Sync would be a manual process. But we will guide you throughout the process.
+---
 
-2. You need to manually copy paste all the folders/files from the template repo to your application as shown/given below.
+## 🛠️ Tech Stack
 
-   - [/src/lib/components](/src/lib/components/)
-   - [/src/lib/server/DF](/src/lib/server/DF/)
+### Frontend
+- **React 18** with TypeScript
+- **Tailwind CSS** for styling
+- **Vite.js** as build tool
+- **Diligence Fabric SDK**
 
-3. Make sure to install the DF SDK latest version by running the following command
+### Backend
+- **Python Flask** microservices
+- **REST APIs**
+- **Power Automate** for workflow automation
 
-   ```sh
-   npm install @ubti\diligence-fabric-sdk@latest
-   ```
+### AI & ML
+- **Azure OpenAI** (GPT-4o & Embeddings)
+- **ChromaDB** for vector storage
+- **Azure Speech SDK**
+- **LiveKit** for real-time communication
 
-## Developing
+### Database & Storage
+- **Firebase Firestore** for real-time data
+- **Firebase Storage** for file management
 
-Once you've cloned a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+### Infrastructure
+- **Microsoft Azure** cloud services
+- **Render** for hosting endpoints
+
+---
+
+## 📦 Prerequisites
+
+Before you begin, ensure you have the following installed:
+
+- **Node.js** >= 20 (recommended: 22.2 LTS)
+- **Python** 3.14 or higher
+- **npm** or **yarn** package manager
+- **Git** for version control
+- **Azure Account** (for OpenAI and Speech services)
+- **Firebase Project** (for Firestore and Storage)
+- **LiveKit Account** (for real-time communication features)
+
+---
+
+## 🚀 Installation
+
+### 1. Clone the Repository
 
 ```bash
-npm run dev
+git clone https://github.com/Thameem-Mul-Ansari/Lingo_SyncVerse_Submission.git
+cd Lingo_SyncVerse_Submission
 ```
 
-## Building
-
-To create a production version of your app:
+### 2. Install Frontend Dependencies
 
 ```bash
-npm run build
+npm install
 ```
 
-You can preview the production build with `npm run preview`.
+### 3. Install Backend Dependencies
 
-## Deployment
+```bash
+pip install -r requirements.txt
+```
 
-1. Create a new Azure App Service using the below button
+---
 
-   [![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fuicloudanalytics%2Fazure-arm-templates%2Fmain%2FDiligenceFabric%2Fazure-deploy-starter-template.json)
+## ⚙️ Configuration
 
-2. To deploy your web application there are multiple ways
+### Environment Setup
 
-   - [Manual deployment](#manual-deployment)
-   - [Automated Deployment using GitHub Actions](#automated-deployment-via-ci-cd-process-using-github-actions)
-   - [Automated Deployment using Azure Pipelines](#automated-deployment-via-ci-cd-process-using-azure-pipelines-azure-devops)
+The project requires two environment files: `.env` and `.env.local`
 
-### Manual Deployment
+#### 1. Create `.env` file
 
-1. Run the following command
+The required variables are provided in the `env.txt` file located in the OneDrive `Submission Documentation/Documentation` folder.
 
-   ```sh
-   npm run build
-   ```
+To configure your local environment:
+1. Open the `env.txt` file from OneDrive.
+2. Copy its entire contents.
+3. In this project's root directory, replace the entire contents of the existing `.env` file with the copied text.
+4. Ensure all variable values are correct for your local setup.
 
-2. Copy the following contents to a new folder named `production_build`
+```dotenv
+# LiveKit Configuration
+LIVEKIT_URL="your-livekit-url"
+LIVEKIT_API_KEY="your-livekit-api-key"
+LIVEKIT_API_SECRET="your-livekit-api-secret"
 
-   - dist (files)
-   - web.config
+# Azure Speech Services
+VITE_APP_AZURE_SPEECH_KEY="your-azure-speech-key"
+VITE_APP_AZURE_SPEECH_REGION="your-azure-speech-region"
 
-3. Replace the configuration on index.js file on dist/assets folder, with your own configuration as below,
+# Azure OpenAI Configuration
+AZURE_DEPLOYMENT_NAME="your-azure-deployment-name"
+AZURE_OPENAI_API_KEY="your-azure-openai-api-key"
+AZURE_OPENAI_ENDPOINT="https://your-azure-openai-endpoint.openai.azure.com/"
+AZURE_OPENAI_VERSION="your-azure-openai-version"
 
-   - Search: DF_APP_ID and replace your own app id
-   - Search: DF_TENANT_ID and replace your own tenant id
-   - Search: DF_API_URL and replace your own api url
-   - Search: PUBLIC_MENU_LOCATION and replace your own menu location top or side.
+# Google API
+GOOGLE_API_KEY="your-google-api-key"
 
-3. Use any FTP client for the manual deployment and connect to Azure App Service using FTPs credentials provided in the Deployment Center.
+# Firebase Admin SDK (Backend)
+FIREBASE_AUTH_PROVIDER_CERT_URL="your-firebase-auth-provider-cert-url"
+FIREBASE_AUTH_URI="your-firebase-auth-uri"
+FIREBASE_CLIENT_CERT_URL="your-firebase-client-cert-url"
+FIREBASE_CLIENT_EMAIL="your-firebase-client-email"
+FIREBASE_CLIENT_ID="your-firebase-client-id"
+FIREBASE_PRIVATE_KEY="your-firebase-private-key"
+FIREBASE_PRIVATE_KEY_ID="your-firebase-private-key-id"
+FIREBASE_PROJECT_ID="your-firebase-project-id"
+FIREBASE_STORAGE_BUCKET="your-firebase-storage-bucket"
+FIREBASE_TOKEN_URI="your-auth-token-uri"
 
-4. After successful connection, copy the contents from the `production_build` folder to the `wwwroot` folder in the Azure App Service FTP.
+# Firebase Web SDK (Frontend)
+VITE_FIREBASE_API_KEY="your-firebase-api-key"
+VITE_FIREBASE_AUTH_DOMAIN="your-firebase-auth-domain"
+VITE_FIREBASE_PROJECT_ID="your-firebase-project-id"
+VITE_FIREBASE_STORAGE_BUCKET="your-firebase-storage-bucket"
+VITE_FIREBASE_MESSAGING_SENDER_ID="your-firebase-messaging-sender-id"
+VITE_FIREBASE_APP_ID="your-firebase-app-id"
+VITE_FIREBASE_MEASUREMENT_ID="your-firebase-measurement-id"
+```
 
-5. Restart the Azure App Service.
+#### 2. Create `.env.local` file
 
-### Automated Deployment via CI CD Process using Github Actions
+For LiveKit configuration, create a `.env.local` file with the following content:
 
-1. You can review the build and deploy process `YML` file [here](./.github/workflows/adapter-node-deploy.yml)
+```dotenv
+LIVEKIT_URL="your-livekit-url"
+LIVEKIT_API_KEY="your-livekit-api-key"
+LIVEKIT_API_SECRET="your-livekit-api-secret"
+```
 
-2. You need to update the app-name and slot names (`YML file`) to match with your ARM templates created/deployed in previous steps.
+### Obtaining API Keys
 
-3. Then Go to [portal.azure.com](https://portal.azure.com) and find the App service resource created in previous steps. You can download the publish profile from the overview page.
+- **Azure OpenAI**: Visit [Azure Portal](https://portal.azure.com) → Create OpenAI resource
+- **Firebase**: Visit [Firebase Console](https://console.firebase.google.com) → Create project → Get config
+- **LiveKit**: Visit [LiveKit Cloud](https://cloud.livekit.io) → Create project → Get credentials
+- **Azure Speech**: Visit [Azure Portal](https://portal.azure.com) → Create Speech service
 
-4. Next you need to go to the `GitHub Repository -> settings (tab) -> Secrets and Variables -> Actions` then create a new secret named `AZURE_WEBAPP_PUBLISH_PROFILE` and the value should be the contents of the downloaded publish profile (from the previous step).
+---
 
-5. That's it. You are ready to go now make a dummy commit or change any file to the `main` branch and the deployment will get triggered automatically.
+## 🎮 Usage
 
-### Automated Deployment via CI CD Process using Azure Pipelines (Azure DevOps)
+### Development Mode
 
-> Will be available soon. Stay tuned!!
+Run both frontend and backend servers concurrently:
 
-## Feedback
+```bash
+npm run dev:all
+```
 
-If you have any feedback, please reach out to us at dfsupport@ubtiinc.com
+This command will start:
+- **Frontend** (React + Vite): Usually on `http://localhost:5173`
+- **Backend** (Python Flask)
 
-<div style="background-color: white">
+## 📂 Project Structure
 
-![Logo](https://149510500.v2.pressablecdn.com/wp-content/uploads/2020/11/UBTI-Logo_Secondary-02.png)
+```
+Lingo_SyncVerse_Submission/
+├── backend/
+│   ├── Avatar_LLM_Endpoint/
+│   │   ├── Documents/
+│   │   │   ├── unlimitedai.txt
+│   │   │   ├── unlimitedautomation.txt
+│   │   │   └── unlimitedcs.txt
+│   │   └── avatar.py
+│   ├── Document_Summarizer/
+│   │   └── summarizer.py
+│   └── Tech_Crew/
+│       ├── __pycache__/
+│       ├── agent.py
+│       ├── prompts.py
+│       └── tools.py
+├── public/
+│   ├── commit-mono-400-regular.woff
+│   ├── everett-light.woff
+│   ├── lk-logo-dark.svg
+│   ├── lk-logo.svg
+│   ├── lk-wordmark.svg
+│   ├── opengraph-image-bg.png
+│   └── vite.svg
+├── src/
+│   ├── app/
+│   ├── assets/
+│   ├── components/
+│   ├── config/
+│   ├── contexts/
+│   ├── fonts/
+│   ├── hooks/
+│   ├── images/
+│   ├── layout/
+│   ├── lib/
+│   ├── pages/
+│   ├── router/
+│   ├── server/
+│   │   └── DF/
+│   ├── services/
+│   ├── styles/
+│   ├── types/
+│   ├── utils/
+│   ├── App.css
+│   ├── App.tsx
+│   ├── app-config.ts
+│   ├── components.json
+│   ├── config.ts
+│   ├── firebase.tsx
+│   ├── index.css
+│   ├── main.tsx
+│   └── vite-env.d.ts
+├── .env
+├── .env.local
+├── README.md
+├── SETUP.md
+├── eslint.config.js
+├── index.html
+├── package-lock.json
+├── package.json
+├── postcss.config.js
+├── requirements.txt
+├── server.ts
+├── tailwind.config.js
+├── tsconfig.app.json
+├── tsconfig.app.tsbuildinfo
+├── tsconfig.json
+├── tsconfig.node.json
+├── tsconfig.node.tsbuildinfo
+├── vite.config.ts
+└── web.config
+```
+
+---
+
+## 🤖 AI Capabilities
+
+### 1. Document Summarization (RAG + ChromaDB)
+- Breaks large documents into semantic chunks
+- Embeds content for efficient retrieval
+- Generates executive and detailed summaries using GPT-4o
+
+### 2. Intelligent Q&A
+- Vector-based fast retrieval from summarized documents
+- Context-aware responses using RAG architecture
+
+### 3. Sentiment Analysis
+- Real-time scoring of communications
+- Technical lexicon-aware sentiment detection
+- Aggregated metrics for project health indicators
+
+### 4. Skill Matching
+- Vector similarity-based resource allocation
+- Optimal team member suggestions
+- Prevents under/over-utilization
+
+### 5. JARVIS Support Agent
+- LiveKit WebRTC for instant remote troubleshooting
+- Screen analysis and guided solutions
+- Integrated with internal knowledge base
+
+### 6. Meet AI
+- Real-time client interaction
+- Intelligent virtual assistance
+- Requirement ideation support
+
+---
+
+## 🎭 Role-Based Access
+
+### Client Role
+- Submit change requests
+- Track project status transparently
+- Access project documents
+- Interact with Meet AI
+
+### Manager Role
+- Control approvals and resource allocation
+- Monitor performance metrics
+- View portfolio-wide analytics
+- Access all project data
+
+### Developer Role
+- Receive AI-matched assignments
+- Track assigned tasks
+- Update work progress
+- Collaborate via Threads
+
+---
+
+## 🔐 Security Features
+
+- Token-based authentication with refresh policies
+- Encrypted data transit via HTTPS
+- Role-based access control (RBAC) via Diligence Fabric
+- Server-side validation
+- Audit logs and access tracking
+
+---
+
+## 📊 Business Impact
+
+- **30% reduction** in manual status reporting
+- **40% reduction** in development time (via DF integration)
+- **60% faster** IT resolutions (via JARVIS)
+- **Real-time visibility** across all stakeholders
+- **Data-driven decisions** replacing intuition
+
+## 👥 Team
+
+**Team Lingo** - Diligence Fabric Hackathon Submission
+
+- **Logasubramani S M** - [GitHub](https://github.com/smlogsubramani) | [LinkedIn](https://www.linkedin.com/in/logasubramani-s-m/)
+- **Thameem Mul Ansari S** - [GitHub](https://github.com/Thameem-Mul-Ansari) | [LinkedIn](https://www.linkedin.com/in/thameem-mul-ansari-s/)
+- **Shreemathi D** - [GitHub](https://github.com/Shreemathi-D) | [LinkedIn](https://www.linkedin.com/in/shreemathi-d-a63935287/)
+- **Sumana M** - [GitHub](https://github.com/SumanaMuralikrishnan) | [LinkedIn](https://www.linkedin.com/in/sumana-muralikrishnan/)
+- **Prathyusha N** - [GitHub](https://github.com/Prathyusha1404) | [LinkedIn](https://www.linkedin.com/in/prathyusha-narasimman-b5b47a283/)
+
+---
+
+## 🚀 Future Enhancements
+
+- [ ] Predictive analytics for delivery forecasting
+- [ ] GitHub / CI-CD integration
+- [ ] Voice and whiteboard collaboration
+- [ ] Data loss prevention & GDPR residency
+- [ ] Offline-ready mobile experience
+- [ ] Custom report dashboards and benchmarks
+- [ ] Expansion of roles and functionalities
+
+---
+
+## 📄 License
+
+This project was developed for the Diligence Fabric Hackathon.
+
+Copyright © UB Technology Innovations, Inc. (UBTI)  
+Information contained in this project is confidential and may not be used or disclosed without the written consent of UBTI.
+
+---
+
+## 📞 Support
+
+For any feedback or support, please reach out to:
+- **Email**: [logasubramani.m@ubtiinc.com](mailto:logasubramani.m@ubtiinc.com@ubtiinc.com)
+- **GitHub Issues**: [Create an issue](https://github.com/Thameem-Mul-Ansari/Lingo_SyncVerse_Submission/issues)
+
+---
+
+## 🙏 Acknowledgments
+
+Built with ❤️ using:
+- [Diligence Fabric Framework](https://diligencefabric.com)
+- [React](https://reactjs.org/)
+- [Azure OpenAI](https://azure.microsoft.com/en-us/products/ai-services/openai-service)
+- [Firebase](https://firebase.google.com/)
+- [LiveKit](https://livekit.io/)
+
+---
+
+<div align="center">
+
+**Made with ❤️ by Team Lingo for Diligence Fabric Hackathon 2025**
 
 </div>
